@@ -1,7 +1,7 @@
 # Sumary
 
 * [Getting Started](#)
-* [Requirements](#)
+* [Requirements](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/requirements)
 * [Examples of use](#)
 * [Supported Formats](#)
 * [FAQ](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)

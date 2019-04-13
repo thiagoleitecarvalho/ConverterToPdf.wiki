@@ -1,6 +1,6 @@
 # FAQ
 
-* [Why do you use so old version of iText?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do you-use-so-old-version-of-iText) 
+* [Why do you use so old version of iText?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-so-old-version-of-iText) 
 
 * Why do you use JODCOnverter to converts some files to PDF? This was the best way I found to convert. Apache POI showed some problems with tables and images. Unfortunately, you need an office installed on the host machine.
 

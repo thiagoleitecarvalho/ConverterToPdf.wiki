@@ -4,7 +4,7 @@
 
 * [Why do you use JODCOnverter to converts the files to PDF?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-JODCOnverter-to-converts-the-files-to-PDF)
 
-* [Which is the best version of Java to use with the ConverterToPdf?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Which-is-the-best-version-of-Java-to-use-with the-ConverterToPdf)
+* [Which is the best version of Java to use with the ConverterToPdf?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Which-is-the-best-version-of-Java-to-use-with-the-ConverterToPdf)
 
 ## Why do you use so old version of iText?
 

@@ -4,9 +4,11 @@ To start using ConverterToPdf you need to configure your pom.xml to import the j
 
 xml
 
+After that, take a look at the additional dependencies that you should import.
+
 # First example
 
-After that, take a look at the additional dependencies that you should import. Thus, you are ready to create the code to make conversions. The next, code is a simple example to convert a txt file to PDF.
+Thus, you are ready to create the code to make conversions. The next, code is a simple example to convert a txt file to PDF.
 
 code
 

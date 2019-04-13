@@ -4,6 +4,6 @@
 * [Requirements](#)
 * [Examples of use](#)
 * [Supported Formats](#)
-* [FAQ](#)
+* [FAQ](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)
 * [Versions Notes](#)
 

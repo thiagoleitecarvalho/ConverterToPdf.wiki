@@ -12,6 +12,6 @@ code
 
 # Seting the page
 
-If you want, it's possible set the page size. The next code, show this.
+If you want, it's possible to set the page size. The next code, show this.
 
 code

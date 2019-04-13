@@ -5,5 +5,5 @@
 * [Examples of use](#)
 * [Supported Formats](#)
 * [FAQ](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)
-* [Versions Notes](#)
+* [Versions Notes](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions Notes)
 

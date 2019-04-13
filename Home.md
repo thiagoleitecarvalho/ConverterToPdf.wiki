@@ -3,7 +3,7 @@
 * [Getting Started](#)
 * [Requirements](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Requirements)
 * [Examples of use](#)
-* [Supported Formats](#)
+* [Supported Formats](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Supported-Formats)
 * [FAQ](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)
 * [Versions Notes](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)
 

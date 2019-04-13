@@ -1,3 +1,3 @@
 # FAQ
 
-<!-- * Why do you use so old version of iText? -->
+* Why do you use so old version of iText?

@@ -1,5 +1,5 @@
 # FAQ
-
+<!--
 * [Why do you use so old version of iText?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-so-old-version-of-iText)
 
 * [Why do you use JODCOnverter to converts the files to PDF?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-JODCOnverter-to-converts-the-files-to-PDF)
@@ -17,3 +17,5 @@ This was the best way I found to convert. Apache POI showed some problems with t
 ## Which is the best version of Java to use with the ConverterToPdf?
 
 Java 8
+
+-->

@@ -12,8 +12,8 @@ Thus, you are ready to create the code to make conversions. The next, code is a 
 
 code
 
-# Seting the page
+# Seting the pagesize and page orientation
 
-If you want, it's possible to set the page size. The next code, show this.
+If you want, it's possible to set the page size and orientation. The next code, show this.
 
 code

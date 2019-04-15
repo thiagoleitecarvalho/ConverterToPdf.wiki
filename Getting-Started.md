@@ -8,7 +8,7 @@ After that, take a look at the additional dependencies that you should import.
 
 # First example
 
-Thus, you are ready to create the code to make conversions. The next, code is a simple example to convert a txt file to PDF.
+Thus, you are ready to create the code to make conversions. The next code is a simple example to convert a txt file to PDF.
 
 code
 

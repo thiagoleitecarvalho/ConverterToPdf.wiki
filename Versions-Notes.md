@@ -4,3 +4,5 @@
 * It's possible to set the page size.
 * Converts files one by one.
 * It's possible to set the page orientation.
+
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

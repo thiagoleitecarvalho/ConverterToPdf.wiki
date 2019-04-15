@@ -19,3 +19,5 @@ This was the best way I found to convert. Apache POI showed some problems with t
 Java 8
 
 -->
+
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

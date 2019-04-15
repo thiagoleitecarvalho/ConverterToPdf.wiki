@@ -17,3 +17,6 @@ code
 If you want, it's possible to set the page size and orientation. The next code, show this.
 
 code
+
+
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

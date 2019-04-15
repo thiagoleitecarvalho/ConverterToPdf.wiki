@@ -11,3 +11,5 @@ The currently supported formats are:
 * BMP
 * GIF
 * RTF
+
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

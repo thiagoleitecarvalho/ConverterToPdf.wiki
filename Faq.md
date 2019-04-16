@@ -1,5 +1,5 @@
 # FAQ
-<!--
+
 * [Why do you use so old version of iText?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-so-old-version-of-iText)
 
 * [Why do you use JODCOnverter to converts the files to PDF?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-JODCOnverter-to-converts-the-files-to-PDF)

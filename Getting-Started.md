@@ -1,3 +1,11 @@
+# Architecture
+
+ConvertToPdf has a simple architecture. It's a layer on some third-party components. The next image shows this.
+
+Image
+
+Basically, it has a mechanism that receives files that will be processed by converters. These converters communicate with the iText and JODConverter libraries. Thus, bytes representing PDF files are returned. 
+
 # Configuration
 
 To start using ConverterToPdf you need to configure your pom.xml to import the jar. To do this, copy and paste the following code:

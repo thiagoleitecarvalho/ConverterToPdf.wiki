@@ -12,7 +12,7 @@ To start using ConverterToPdf you need to configure your pom.xml to import the j
 
 xml
 
-After that, take a look at the additional dependencies that you should import.
+After that, take a look at the additional dependencies that you must import.
 
 # First example
 

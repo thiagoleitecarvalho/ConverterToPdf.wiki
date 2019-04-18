@@ -1,6 +1,6 @@
 # Architecture
 
-ConvertToPdf has a simple architecture. It's a layer on some third-party components. The next image shows this.
+ConverterToPdf has a simple architecture. It's a layer on some third-party components. The next image shows this.
 
 Image
 

@@ -24,7 +24,9 @@ After that, take a look at the additional dependencies that you must import.
 
 Thus, you are ready to create the code to make conversions. The next code is a simple example to convert a txt file to PDF.
 
-code
+```java
+//Java code here
+```
 
 To see more examples, access Client Project in the git hub.
 
@@ -32,7 +34,9 @@ To see more examples, access Client Project in the git hub.
 
 If you want, it's possible to set the page size and orientation. The next code, show this.
 
-code
+```java
+//Java code here
+```
 
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

@@ -4,7 +4,7 @@ ConverterToPdf has a simple architecture. It's a layer on some third-party compo
 
 Image
 
-Basically, it has a engine that receives files that will be processed by converters. These converters communicate with the iText and JODConverter libraries. Thus, bytes representing PDF files are returned. 
+Basically, it has a engine that receives files that will be processed by converters. These converters communicate with the iText, JTidy, Flyinf Saucer and JODConverter libraries. Thus, bytes representing PDF files are returned. 
 
 # Configuration
 

@@ -11,6 +11,7 @@ Basically, it has a engine that receives files that will be processed by convert
 To start using ConverterToPdf you need to configure your pom.xml to import the jar. To do this, copy and paste the following code:
 
 ```xml
+<!--ConverterToPdf-->
 <dependency>
   <groupId></groupId>
   <artifactId></artifactId>

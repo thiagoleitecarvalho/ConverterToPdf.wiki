@@ -1,12 +1,12 @@
 # FAQ
-
+<1--
 * [Why do you use so old version of iText?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-so-old-version-of-iText)
 
 * [Why do you use JODCOnverter to converts the files to PDF?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-JODCOnverter-to-converts-the-files-to-PDF)
 
 * [Which is the best version of Java to use with the ConverterToPdf?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Which-is-the-best-version-of-Java-to-use-with-the-ConverterToPdf)
 
-* [Why can not I set the page size and orientation for OfficeConverter](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-can-not-I-set-the-page-size-and-orientation-for-OfficeConverter)
+* [Why can not I set the page size and orientation for OfficeConverter?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-can-not-I-set-the-page-size-and-orientation-for-OfficeConverter)
 
 ## Why do you use so old version of iText?
 

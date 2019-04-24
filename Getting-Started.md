@@ -6,6 +6,10 @@ Image
 
 Basically, it has a engine that receives files that will be processed by converters. These converters communicate with the iText, JTidy, Flyinf Saucer and JODConverter libraries. Thus, bytes representing PDF files are returned. 
 
+For this engine to work, the following classes are available. These are the main classes, but there are still others that support them.
+
+Image Model
+
 # Configuration
 
 To start using ConverterToPdf you need to configure your pom.xml to import the jar. To do this, copy and paste the following code:

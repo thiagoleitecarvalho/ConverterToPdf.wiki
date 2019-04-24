@@ -27,11 +27,11 @@ After that, take a look at the additional dependencies that you must import.
 
 # How to use?
 
-ConverterToPdf is a fluent API, so a few steps should be followed. 
+ConverterToPdf is a fluent API, so some steps must be followed to use it properly. 
 
 1. Always create the manager for a converter type;
 2. Configure your format;
-3. If availabel, set the page size and/or orientation;
+3. If available, set the page size and/or orientation;
 4. Set the origin, by bytes or by file;
 5. Validate the datas;
 6. Convert.

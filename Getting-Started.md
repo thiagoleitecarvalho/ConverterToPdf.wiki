@@ -52,6 +52,6 @@ If you want, it's possible to set the page size and orientation. The next code, 
 ```
 ## Other types
 
-To see more examples, access Client Project in the git hub.
+To see more examples, access [Examples of Use](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use).
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

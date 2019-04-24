@@ -25,7 +25,18 @@ To start using ConverterToPdf you need to configure your pom.xml to import the j
 
 After that, take a look at the additional dependencies that you must import.
 
-# First example
+# How to use?
+
+ConverterToPdf is a fluent API, so a few steps should be followed. 
+
+1. Always create the manager for a converter type;
+2. Configure your format;
+3. If availabel, set the page size and/or orientation;
+4. Set the origin, by bytes or by file;
+5. Validate the datas;
+6. Convert.
+
+## First example
 
 Thus, you are ready to create the code to make conversions. The next code is a simple example to convert a txt file to PDF.
 

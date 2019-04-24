@@ -50,7 +50,7 @@ If you want, it's possible to set the page size and orientation. The next code, 
 ```java
 //Java code here
 ```
-## Others types
+## Other types
 
 To see more examples, access Client Project in the git hub.
 

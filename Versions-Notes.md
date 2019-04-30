@@ -17,7 +17,6 @@
 # Version 2.1.0
 * Add watermark.
 * Merge pdf's
-
 -->
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

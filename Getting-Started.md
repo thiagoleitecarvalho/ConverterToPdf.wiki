@@ -50,11 +50,11 @@ If you want, it's possible to set the page size and orientation. The next code, 
 ```java
 //Java code here
 ```
-
+<!--
 ## Dynamically getting the ConverterManager
 
 If you need it, you can get the ConverterManager dynamically. To do this, use the following code:
-
+-->
 
 ```java
 //Java code here

@@ -29,10 +29,10 @@ After that, take a look at the additional dependencies that you must import.
 
 ConverterToPdf is a fluent API, so some steps must be followed to use it properly. 
 
-1. Always create the manager for a converter type;
+1. Create the manager;
 2. Configure your format;
-3. If available, set the page size and/or orientation;
-4. Set the origin, by bytes or by file;
+3. Set the origin, by bytes or by file;
+4. Add the customized configurations, if you want;
 5. Validate the datas;
 6. Convert.
 

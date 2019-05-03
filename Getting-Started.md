@@ -45,12 +45,7 @@ Thus, you are ready to create the code to make conversions. The next code is a s
 ```
 ## Customized configurations
 
-If you want, it's possible to set a few configurations, to each kind of file. By example, it's possible to set the page size and orientation for txt. The next code, show this.
-
-```java
-//Java code here
-```
-To see the customized configurations currently available, click [here](#)
+If you want, it's possible to set a few configurations, to each kind of file. To see the customized configurations currently available, click [here]((https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/customized-configurations)
 
 <!--
 ## Dynamically getting the ConverterManager

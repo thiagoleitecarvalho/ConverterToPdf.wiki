@@ -27,4 +27,6 @@ Because these characteristics belong to the input file, in the case DOC, ODT, PP
 
 -->
 
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Supported-Formats)
+[Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)

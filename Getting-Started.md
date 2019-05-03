@@ -45,7 +45,7 @@ Thus, you are ready to create the code to make conversions. The next code is a s
 ```
 ## Customized configurations
 
-If you want, it's possible to set a few configurations, to each kind of file. To see the customized configurations currently available, click [here]((https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/customized-configurations)
+If you want, it's possible to set a few configurations, to each kind of file. To see the customized configurations currently available, click [here](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/customized-configurations)
 
 <!--
 ## Dynamically getting the ConverterManager

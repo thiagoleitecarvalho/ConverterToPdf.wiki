@@ -54,12 +54,12 @@ If you want, it's possible to set the page size and orientation. The next code, 
 ## Dynamically getting the ConverterManager
 
 If you need it, you can get the ConverterManager dynamically. To do this, use the following code:
--->
+
 
 ```java
 //Java code here
 ```
-
+-->
 ## Other types
 
 To see more examples, access [Examples of Use](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use).

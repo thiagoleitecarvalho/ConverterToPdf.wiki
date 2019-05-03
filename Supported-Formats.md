@@ -12,4 +12,6 @@ The currently supported formats are:
 * GIF
 * RTF
 
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use)
+[Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/)
+[Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)

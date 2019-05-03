@@ -66,5 +66,5 @@ If you need it, you can get the ConverterManager dynamically. To do this, use th
 
 To see more examples, access [Examples of Use](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use).
 
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
 [Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Requirements)

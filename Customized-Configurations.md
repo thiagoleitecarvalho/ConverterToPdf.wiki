@@ -10,4 +10,6 @@ For this converters, you can set page size and page orientation. To do this, use
 ```
 
 
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Requirements)
+[Wiki Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use)

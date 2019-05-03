@@ -50,7 +50,7 @@ If you want, it's possible to set a few configurations, to each kind of file. By
 ```java
 //Java code here
 ```
-To see the austomized configurations currently available, click [here](#)
+To see the customized configurations currently available, click [here](#)
 
 <!--
 ## Dynamically getting the ConverterManager

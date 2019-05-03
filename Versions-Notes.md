@@ -19,4 +19,5 @@
 * Merge pdf's
 -->
 
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)
+[Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

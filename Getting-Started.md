@@ -43,13 +43,15 @@ Thus, you are ready to create the code to make conversions. The next code is a s
 ```java
 //Java code here
 ```
-## Seting the page size and page orientation
+## Customized configurations
 
-If you want, it's possible to set the page size and orientation. The next code, show this.
+If you want, it's possible to set a few configurations, to each kind of file. By example, it's possible to set the page size and orientation for txt. The next code, show this.
 
 ```java
 //Java code here
 ```
+To see the austomized configurations currently available, click [here](#)
+
 <!--
 ## Dynamically getting the ConverterManager
 

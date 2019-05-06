@@ -32,7 +32,7 @@ ConverterToPdf is a fluent API, so some steps must be followed to use it properl
 1. Create the manager;
 2. Configure your format;
 3. Set the origin, by bytes or by file;
-4. Add the customized configurations, if you want;
+4. Add the optional customized configurations, if you want;
 5. Validate the datas;
 6. Convert.
 
@@ -47,16 +47,6 @@ Thus, you are ready to create the code to make conversions. The next code is a s
 
 If you want, it's possible to set a few configurations, to each kind of file. To see the customized configurations currently available, click [here](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/customized-configurations)
 
-<!--
-## Dynamically getting the ConverterManager
-
-If you need it, you can get the ConverterManager dynamically. To do this, use the following code:
-
-
-```java
-//Java code here
-```
--->
 ## Other types
 
 To see more examples, access [Examples of Use](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use).

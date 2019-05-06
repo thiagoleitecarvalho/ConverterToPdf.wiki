@@ -1,9 +1,8 @@
 # Version 1.0.0
 
 * Converters for txt, doc, docx, odt, html, jpeg(jpg), tiff(tif), png, bmp, gif, rtf.
-* It's possible to set the page size.
+* It's possible to set the page size and page orientation for Txt/Images.
 * Converts files one by one.
-* It's possible to set the page orientation.
 
 <!--
 # Version 1.1.0
@@ -17,6 +16,10 @@
 # Version 2.1.0
 * Add watermark.
 * Merge pdf's
+
+# Version 2.2.0
+* It's possible to set optional configurations to OfficeConverter.
+
 -->
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)

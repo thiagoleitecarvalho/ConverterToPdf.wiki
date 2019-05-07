@@ -10,7 +10,7 @@
 
 ## Why do you use so old version of iText?
 
-This is the latest version that is 100% free. It is currently covering all needs. If one day is not enough, an update will be made.
+This is the latest version which is 100% free. It is currently covering all needs. If one day is not enough, an update will be made.
 
 ## Why do you use JODCOnverter to converts the files to PDF?
 

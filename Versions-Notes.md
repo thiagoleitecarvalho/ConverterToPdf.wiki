@@ -1,4 +1,4 @@
-# Version 1.0.0
+# Version 1.0.0(released in dd/mm/yyyy)
 
 * Converters for txt, doc, docx, odt, html, jpeg(jpg), tiff(tif), png, bmp, gif, rtf.
 * It's possible to set the page size and page orientation for Txt/Images.

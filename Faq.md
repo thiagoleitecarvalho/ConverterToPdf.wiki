@@ -1,5 +1,5 @@
 # FAQ
-<!--
+
 * [Why do you use so old version of iText?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-so-old-version-of-iText)
 
 * [Why do you use JODCOnverter to converts the files to PDF?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-do-you-use-JODCOnverter-to-converts-the-files-to-PDF)
@@ -23,9 +23,6 @@ It's was compiled in Java 8, but the oldest Java version compatible is Java 5.
 ## Why can not I set the page size and orientation for OfficeConverter?
 
 Because these characteristics belong to the input file, in the case DOC, ODT, PPT, etc. Thus, the generated PDF can not change these characteristics without generating inexperienced results. Therefore, it is best not to allow such configurations.
-
-
--->
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Supported-Formats)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

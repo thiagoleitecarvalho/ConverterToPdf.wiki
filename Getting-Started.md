@@ -8,7 +8,7 @@ Basically, it has a engine that receives files that will be processed by convert
 
 For this engine to work, the following classes are available. These are the main classes, but there are still others that support them.
 
-<img src="https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/images/ClassDiagram.png" width="1945" height="1127">
+<img src="https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/images/ClassDiagram.png" width="1500" height="869">
 
 # Configuration
 

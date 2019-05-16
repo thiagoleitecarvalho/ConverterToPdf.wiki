@@ -2,10 +2,33 @@ Depending on the converter used, some settings are available. Also, some are com
 
 ## TxtConverter and Images Converters(GIF, BMP, PNG, JPEG, TIFF)
 
-For this converters, you can set page size and page orientation. To do this, use the following codes:
+For this converters, you can set page size and/or page orientation. To do this, use the following codes:
 
 ```java
-//java code here
+		TxtImageConfiguration configurations = new TxtImageConfiguration();
+		configurations.setPageSize(EPageSize.A5);
+		
+		ConverterManager converterManagerTxt = new ConverterManager();
+		byte[] fileConvertedTxt = converterManagerTxt
+				.createFor(EFormat.TXT)
+				.setFile(bytesTxt)
+				.setConfigurations(configurations)
+				.validade()
+				.convert();
+
+                TxtImageConfiguration  configurations = new TxtImageConfiguration();
+		configurations.setOrientation(EOrientation.LANDSCAPE);
+				
+		ConverterManager converterManagerTiff = new ConverterManager();		
+		File fileTiff = new File("resources/file.tif");
+		byte[] bytesTiff = Files.readAllBytes(fileTiff.toPath());
+		
+		byte[] fileConvertedTiff = converterManagerTiff
+				.createFor(EFormat.TIFF)
+				.setFile(bytesTiff)
+				.setConfigurations(configurations)
+				.validade()
+				.convert();
 ```
 
 

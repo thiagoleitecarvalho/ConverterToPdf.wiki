@@ -30,7 +30,7 @@ public class Example {
 
 		Example example = new Example();
 		
-    	example.convertByByte();
+    	        example.convertByByte();
 		example.convertByFile();
 		
 	}

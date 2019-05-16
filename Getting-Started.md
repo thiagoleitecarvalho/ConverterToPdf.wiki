@@ -17,9 +17,9 @@ To start using ConverterToPdf you need to configure your pom.xml to import the j
 ```xml
 <!--ConverterToPdf-->
 <dependency>
-  <groupId></groupId>
-  <artifactId></artifactId>
-  <version></version>
+    <groupId>com.github.thiagoleitecarvalho</groupId>
+    <artifactId>convertertopdf</artifactId>
+    <version>1.0.0</version>
 </dependency>
 ```
 
@@ -41,7 +41,13 @@ ConverterToPdf is a fluent API, so some steps must be followed to use it properl
 Thus, you are ready to create the code to make conversions. The next code is a simple example to convert a txt file to PDF.
 
 ```java
-//Java code here
+		ConverterManager converterManagerTxt = new ConverterManager();
+		File fileTxt = new File("resources/file.txt");
+		byte[] fileConvertedTxt = converterManagerTxt
+				.createFor(EFormat.TXT)
+				.setFile(fileTxt)
+				.validade()
+				.convert();
 ```
 ## Customized configurations
 

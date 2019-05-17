@@ -30,7 +30,7 @@ After that, take a look at the additional dependencies that you must import.
 ConverterToPdf is a fluent API, so some steps must be followed to use it properly. 
 
 1. Create the manager;
-2. Configure your format;
+2. Configure your format, by a String or by EFormat enum;
 3. Set the origin, by bytes or by file;
 4. Add the optional customized configurations, if you want;
 5. Validate the datas;

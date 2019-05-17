@@ -1,4 +1,4 @@
-The currently supported formats are:
+The currently supported formats that can be converted are:
 
 * TXT
 * DOC

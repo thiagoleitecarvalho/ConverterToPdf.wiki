@@ -1,4 +1,4 @@
-Depending on the converter used, some settings are available. Also, some are common for more than one converter. The settings are:
+Depending on the converter used, some settings are available. In addition, some settings are common for more than one converter. The currently available settings are:
 
 ## TxtConverter and Images Converters(GIF, BMP, PNG, JPEG, TIFF)
 

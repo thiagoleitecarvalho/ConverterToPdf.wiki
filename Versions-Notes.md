@@ -5,19 +5,19 @@
 * Converts files one by one.
 
 <!--
-# Version 1.1.0
+# Version 2.0.0
+* Enable passing a list of files to convert.
+* Improvement the performance
 
+# Version 2.1.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
 
-# Version 2.0.0
-* Enable passing a list of files to convert.
-
-# Version 2.1.0
+# Version 2.2.0
 * Add watermark.
 * Merge pdf's
 
-# Version 2.2.0
+# Version 2.3.0
 * It's possible to set optional configurations to OfficeConverter.
 
 -->

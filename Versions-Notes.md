@@ -7,12 +7,12 @@
 <!--
 # Version 2.0.0
 * Enable passing a list of files to convert.
-* MergerManager: Merge pdf's created from different file types.
 * Improvement the performance
 
 # Version 2.1.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
+* MergerManager: Merge pdf's created from different file types.
 
 # Version 2.2.0
 * Add watermark.

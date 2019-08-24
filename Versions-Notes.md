@@ -7,6 +7,7 @@
 <!--
 # Version 2.0.0
 * Enable passing a list of files to convert.
+* MergerManager: Merge pdf's created from different file types.
 * Improvement the performance
 
 # Version 2.1.0

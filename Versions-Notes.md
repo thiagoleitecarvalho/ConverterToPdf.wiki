@@ -17,6 +17,7 @@
 # Version 2.2.0
 * Add watermark.
 * Merge pdf's
+* I18N
 
 # Version 2.3.0
 * It's possible to set optional configurations to OfficeConverter.

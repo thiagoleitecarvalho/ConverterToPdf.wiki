@@ -5,14 +5,14 @@
 * Converts files one by one.
 
 <!--
-# Version 2.0.0
+# Version 2.1.0
 * Enable passing a list of files to convert.
 * Improvement the performance
+* Added CenericConvert
 
 # Version 2.1.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
-* MergerManager: Merge pdf's created from different file types.
 
 # Version 2.2.0
 * Add watermark.

@@ -5,22 +5,22 @@
 * Converts files one by one.
 
 <!--
-# Version 2.1.0
+# Version 2.2.0
 * Enable passing a list of files to convert.
 * Improvement the performance
 * Added GenericConvert
 
-# Version 2.1.0
+# Version 2.3.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
 * Add log
 
-# Version 2.2.0
+# Version 2.4.0
 * Add watermark.
 * Merge pdf's
 * I18N
 
-# Version 2.3.0
+# Version 2.5.0
 * It's possible to set optional configurations to OfficeConverter.
 
 -->

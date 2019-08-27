@@ -8,11 +8,12 @@
 # Version 2.1.0
 * Enable passing a list of files to convert.
 * Improvement the performance
-* Added CenericConvert
+* Added GenericConvert
 
 # Version 2.1.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
+* Add log
 
 # Version 2.2.0
 * Add watermark.

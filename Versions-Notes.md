@@ -5,10 +5,11 @@
 * Converts files one by one.
 
 <!--
-# Version 2.2.0
+# Version 2.2.1
 * Enable passing a list of files to convert.
 * Improvement the performance
 * Added GenericConvert
+* Improvement Maven dependencies
 
 # Version 2.3.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.

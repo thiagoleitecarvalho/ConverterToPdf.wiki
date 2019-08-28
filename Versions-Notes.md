@@ -23,6 +23,8 @@
 # Version 2.5.0
 * It's possible to set optional configurations to OfficeConverter.
 
+# Version 2.6.0
+* It's possible to set optional configurations to HtmlConverter.
 -->
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)

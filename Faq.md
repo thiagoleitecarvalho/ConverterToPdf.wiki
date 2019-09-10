@@ -8,9 +8,9 @@
 
 * [Why can not I set the page size and orientation for OfficeConverter?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-can-not-I-set-the-page-size-and-orientation-for-OfficeConverter)
 
-* [Sometimes converting PDFs is very processor intensive. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-PDFs-is-very-processor-intensive.-What-is-going-on)
+* [Sometimes converting PDFs is very processor intensive. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-PDFs-is-very-processor-intensive-What-is-going-on)
 
-* [Sometimes converting office files generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-office-files-generates-pdfs-with-overlapping-pages.-What-is-going-on)
+* [Sometimes converting office files generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-office-files-generates-pdfs-with-overlapping-pages-What-is-going-on)
 
 ## Why do you use so old version of iText?
 

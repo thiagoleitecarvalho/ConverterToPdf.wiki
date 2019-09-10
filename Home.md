@@ -6,5 +6,6 @@
 * [Examples of use](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use)
 * [Supported Formats](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Supported-Formats)
 * [FAQ](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)
+* [Miscellaneous](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ/Miscellaneous)
 * [Versions Notes](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)
 

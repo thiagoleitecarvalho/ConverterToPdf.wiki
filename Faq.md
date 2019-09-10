@@ -11,7 +11,7 @@
 * [Sometimes converting PDFs is very processor intensive. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-PDFs-is-very-processor-intensive.-What-is-going-on)
 
 * [Sometimes converting office files generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-office-files-generates-pdfs-with-overlapping-pages.-What-is-going-on)
--->
+
 ## Why do you use so old version of iText?
 
 This is the latest version which is 100% free. It is currently covering all needs. If one day is not enough, an update will be made.

@@ -5,26 +5,27 @@
 * Converts files one by one.
 
 <!--
-# Version 2.2.1
+# Version 2.3.1
 * Enable passing a list of files to convert.
 * Improvement the performance
 * Added GenericConvert
 * Improvement Maven dependencies
+* Converters for PDF
 
-# Version 2.3.0
+# Version 2.4.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
 * Add log
 
-# Version 2.4.0
+# Version 2.5.0
 * Add watermark.
 * Merge pdf's
 * I18N
 
-# Version 2.5.0
+# Version 2.6.0
 * It's possible to set optional configurations to OfficeConverter.
 
-# Version 2.6.0
+# Version 2.7.0
 * It's possible to set optional configurations to HtmlConverter.
 -->
 

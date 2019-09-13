@@ -16,6 +16,7 @@
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
 * Add log
+* Abort on error(aborta ou pula arquivo com erro)
 
 # Version 2.5.0
 * Add watermark.

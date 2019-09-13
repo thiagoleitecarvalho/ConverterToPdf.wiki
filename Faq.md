@@ -30,9 +30,9 @@ Because these characteristics belong to the input file, in the case DOC, ODT, PP
 <!--
 ## Sometimes converting PDFs is very processor intensive. What is going on?
 
-It is an iText bug. When pdf does not have EOF configured correctly, iText 2.1.7 will loop, which creates a heap space error.
+It is an iText bug. When pdf does not have EOF configured correctly, iText 2.1.7 loops, which creates a heap space error or throws IOException. Unfortunately, this situation has no programmatic solution. But if it is possible to rebuild the file, these problems disappear.
 
-## Sometimes converting office files generates pdfs with overlapping pages. What is going on?
+## Sometimes converting text office files(doc, odt, ...) generates pdfs with overlapping pages. What is going on?
 
 This is a source file configuration problem. Generally the file has images, graphics, etc. that are not configured for the text to be around them. This makes the generated pdf inconsistent.
 -->

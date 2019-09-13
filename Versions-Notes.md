@@ -10,7 +10,7 @@
 * Improvement the performance
 * Added GenericConvert
 * Improvement Maven dependencies
-* Converters for PDF
+* Converter for PDF(Merge pdf's)
 
 # Version 2.4.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
@@ -19,7 +19,6 @@
 
 # Version 2.5.0
 * Add watermark.
-* Merge pdf's
 * I18N
 
 # Version 2.6.0

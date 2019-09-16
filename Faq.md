@@ -36,6 +36,6 @@ It is an iText bug. When pdf does not have EOF configured correctly, iText 2.1.7
 
 This is a source file configuration problem. Generally the file has images, graphics, etc. that are not configured for the text to be around them. This makes the generated pdf inconsistent.
 
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Supported-Formats)
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Miscellaneous)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
 [Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)

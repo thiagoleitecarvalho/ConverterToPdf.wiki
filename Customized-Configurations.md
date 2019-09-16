@@ -30,7 +30,7 @@ For this converters, you can set page size and/or page orientation. To do this, 
 				"converted/tiffConverted.pdf");
 
 		ConverterManager
-			.createConverterFor(EFormat.TXT)
+			.createConverterFor(EFormat.TIFF)
 			.from(bytesTiff)
 			.to(fileOutTiff)
 			.setConfigurations(configurations)

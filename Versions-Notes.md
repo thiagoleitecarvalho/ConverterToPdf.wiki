@@ -12,20 +12,20 @@
 * Improvement Maven dependencies
 * Converter for PDF(Merge pdf's)
 <!--
-# Version 2.4.0
+# Version 2.6.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Add page numbers in converted pdf's.
 * Add log
-* Abort on error(aborta ou pula arquivo com erro)
 
-# Version 2.5.0
+# Version 2.9.0
 * Add watermark.
 * I18N
+* Abort on error(aborta ou pula arquivo com erro)
 
-# Version 2.6.0
+# Version 2.10.0
 * It's possible to set optional configurations to OfficeConverter.
 
-# Version 2.7.0
+# Version 2.11.0
 * It's possible to set optional configurations to HtmlConverter.
 -->
 

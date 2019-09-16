@@ -19,7 +19,7 @@ To start using ConverterToPdf you need to configure your pom.xml to import the j
 <dependency>
     <groupId>com.github.thiagoleitecarvalho</groupId>
     <artifactId>convertertopdf</artifactId>
-    <version>1.0.0</version>
+    <version>2.3.1</version>
 </dependency>
 ```
 
@@ -29,25 +29,30 @@ After that, take a look at the additional dependencies that you must import.
 
 ConverterToPdf is a fluent API, so some steps must be followed to use it properly. 
 
-1. Create the manager;
-2. Configure your format, by a String or by EFormat enum;
-3. Set the origin, by bytes or by file;
-4. Add the optional customized configurations, if you want;
-5. Validate the datas;
-6. Convert.
+1. Create the specific converter by the conversion manager;
+2. Set the format by either a String or an EFormat enum, if applicable;
+3. Set the origin, by bytes or by file(s);
+4. Set the output;
+5. Add the optional customized configurations, if you want;
+6. Validate the datas, if applicable;
+7. Convert.
 
 ## First example
 
 Thus, you are ready to create the code to make conversions. The next code is a simple example to convert a txt file to PDF.
 
 ```java
-		ConverterManager converterManagerTxt = new ConverterManager();
 		File fileTxt = new File("resources/file.txt");
-		byte[] fileConvertedTxt = converterManagerTxt
-				.createFor(EFormat.TXT)
-				.setFile(fileTxt)
-				.validade()
-				.convert();
+		FileOutputStream fileOutTxt = new FileOutputStream(
+				"converted/txtConverted.pdf");
+		
+		ConverterManager
+			.createConverterFor(EFormat.TXT)
+			.from(fileTxt)
+			.to(fileOutTxt)
+			.validade()
+			.convert();
+
 ```
 ## Customized configurations
 

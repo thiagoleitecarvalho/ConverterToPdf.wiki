@@ -33,7 +33,7 @@ ConverterToPdf is a fluent API, so some steps must be followed to use it properl
 2. Set the format by either a String or an EFormat enum, if applicable;
 3. Set the origin, by bytes or by file(s);
 4. Set the output;
-5. Add the optional customized configurations, if you want;
+5. Add the optional customized configurations, if you want and if applicable;
 6. Validate the datas, if applicable;
 7. Convert.
 

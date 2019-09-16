@@ -11,6 +11,7 @@ The currently supported formats that can be converted are:
 * PNG
 * BMP
 * GIF
+* PDF
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Examples-of-Use)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/)

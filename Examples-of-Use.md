@@ -1,8 +1,10 @@
 # Examples of Use
 
-The Example Class provides a complete code to make the conversions currently available.
+The Example class provides complete code to make conversions available today. This provides examples that show how to do type-specific conversions or generic conversions.
 
 ```java
+package client.example;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
@@ -29,417 +31,372 @@ public class Example {
 	public static void main(String[] args) throws IOException, PdfConverterException, FileValidationException, FileFormatException, FileNotInformedException, InstantiationException, IllegalAccessException {
 
 		Example example = new Example();
-		
-    	        example.convertByByte();
+
+		example.convertByGenericConverter();
+    	example.convertByByte();
 		example.convertByFile();
 		
+	}
+
+	private void convertByGenericConverter() throws PdfConverterException, FileNotFoundException, FileNotInformedException {
+		
+		File fileTxt = new File("resources/file.txt");
+		File fileTiff = new File("resources/file.tif");
+		File fileHtml = new File("resources/file.html");
+		File fileOdt = new File("resources/file.odt");
+		File fileJpg = new File("resources/file.jpg");
+		File filePdf = new File("resources/file.pdf");
+		File filePdf2 = new File("resources/file2.pdf");
+		
+		FileOutputStream fileOut = new FileOutputStream(
+				"converted/genericFileConverted.pdf");
+		
+		ConverterManager
+			.createGenericConverter()
+			.from(fileTxt, filePdf2, fileTiff, fileHtml, fileOdt, fileTxt, filePdf, fileJpg)
+			.to(fileOut)
+			.convert();
 	}
 
 	private void convertByByte() throws IOException, PdfConverterException, FileValidationException,
 			FileFormatException, FileNotInformedException, FileNotFoundException {
 		
-		File fileTxt = new File("resources/file.txt");
-		byte[] bytesTxt = Files.readAllBytes(fileTxt.toPath());
+		byte[] filePdf = Files.readAllBytes(new File("resources/file.pdf").toPath());
+		FileOutputStream fileOutPdf = new FileOutputStream("converted/pdfConverted1.pdf");
+	
+		ConverterManager
+				.createConverterFor(EFormat.PDF)
+				.from(filePdf)
+				.to(fileOutPdf)
+				.validade()
+				.convert();
 		
+		byte[] fileTxt = Files.readAllBytes(new File("resources/file.txt").toPath());
+		FileOutputStream fileOutTxt = new FileOutputStream("converted/txtConverted1.pdf");
+	
 		TxtImageConfiguration configurations = new TxtImageConfiguration();
 		configurations.setPageSize(EPageSize.A4);
 		configurations.setOrientation(EOrientation.LANDSCAPE);
 		
-		ConverterManager converterManagerTxt = new ConverterManager();
-		byte[] fileConvertedTxt = converterManagerTxt
-				.createFor(EFormat.TXT)
-				.setFile(bytesTxt)
+		ConverterManager
+				.createConverterFor(EFormat.TXT)
+				.from(fileTxt)
+				.to(fileOutTxt)
 				.setConfigurations(configurations)
 				.validade()
 				.convert();
 
-		FileOutputStream outTxt = new FileOutputStream(
-				"converted/txtConverted1.pdf");
-		outTxt.write(fileConvertedTxt);
-		outTxt.flush();
-		outTxt.close();
-		
-		ConverterManager converterManagerGif = new ConverterManager();
 		File fileGif = new File("resources/file.gif");
 		byte[] bytesGif = Files.readAllBytes(fileGif.toPath());
+		FileOutputStream fileOutGif = new FileOutputStream("converted/gifConverted1.pdf");
 		
-		byte[] fileConvertedGif = converterManagerGif
-				.createFor(EFormat.GIF)
-				.setFile(bytesGif)
+		ConverterManager
+				.createConverterFor(EFormat.GIF)
+				.from(bytesGif)
+				.to(fileOutGif)
 				.validade()
 				.convert();
 
-		FileOutputStream outGif = new FileOutputStream(
-				"converted/gifConverted1.pdf");
-		outGif.write(fileConvertedGif);
-		outGif.flush();
-		outGif.close();
-		
 		configurations = new TxtImageConfiguration();
 		configurations.setPageSize(EPageSize.A4);
 				
-		ConverterManager converterManagerTiff = new ConverterManager();		
 		File fileTiff = new File("resources/file.tif");
 		byte[] bytesTiff = Files.readAllBytes(fileTiff.toPath());
+		FileOutputStream fileOutTiff = new FileOutputStream(
+				"converted/tiffConverted1.pdf");
+
 		
-		byte[] fileConvertedTiff = converterManagerTiff
-				.createFor(EFormat.TIFF)
-				.setFile(bytesTiff)
+		ConverterManager
+				.createConverterFor(EFormat.TIFF)
+				.from(bytesTiff)
+				.to(fileOutTiff)
 				.setConfigurations(configurations)
 				.validade()
 				.convert();
 
-		FileOutputStream outTiff = new FileOutputStream(
-				"converted/tiffConverted1.pdf");
-		outTiff.write(fileConvertedTiff);
-		outTiff.flush();
-		outTiff.close();
-
-		ConverterManager converterManagerJpeg = new ConverterManager();
 		File fileJpeg = new File("resources/file.jpg");
 		byte[] bytesJpeg = Files.readAllBytes(fileJpeg.toPath());
+		FileOutputStream fileOutJpeg = new FileOutputStream(
+				"converted/jpgConverted1.pdf");
 		
-		byte[] fileConverted1Jpeg = converterManagerJpeg
-				.createFor(EFormat.JPEG)
-				.setFile(bytesJpeg)
+		ConverterManager
+				.createConverterFor(EFormat.JPEG)
+				.from(bytesJpeg)
+				.to(fileOutJpeg)
 				.validade()
 				.convert();
 
-		FileOutputStream outJpeg = new FileOutputStream(
-				"converted/jpgConverted1.pdf");
-		outJpeg.write(fileConverted1Jpeg);
-		outJpeg.flush();
-		outJpeg.close();
-
-		ConverterManager converterManagerPng = new ConverterManager();
 		File file1Png = new File("resources/file.png");
 		byte[] bytesPng = Files.readAllBytes(file1Png.toPath());
+		FileOutputStream fileOutPng = new FileOutputStream(
+				"converted/pngConverted1.pdf");
 		
-		byte[] fileConvertedPng = converterManagerPng
-				.createFor(EFormat.PNG)
-				.setFile(bytesPng)
+		ConverterManager
+				.createConverterFor(EFormat.PNG)
+				.from(bytesPng)
+				.to(fileOutPng)
 				.validade()
 				.convert();
 
-		FileOutputStream outPng = new FileOutputStream(
-				"converted/pngConverted1.pdf");
-		outPng.write(fileConvertedPng);
-		outPng.flush();
-		outPng.close();
-
-		ConverterManager converterManagerBmp = new ConverterManager();
 		File fileBmpA = new File("resources/file1.bmp");
 		byte[] bytesBmpA = Files.readAllBytes(fileBmpA.toPath());
+		FileOutputStream fileOutBmpA = new FileOutputStream(
+				"converted/bmpConverted1.pdf");
 		
-		byte[] fileConvertedBmpA = converterManagerBmp
-				.createFor(EFormat.BMP)
-				.setFile(bytesBmpA)
+		ConverterManager
+				.createConverterFor(EFormat.BMP)
+				.from(bytesBmpA)
+				.to(fileOutBmpA)
 				.validade()
 				.convert();
 
-		FileOutputStream outBmpA = new FileOutputStream(
-				"converted/bmpConverted1.pdf");
-		outBmpA.write(fileConvertedBmpA);
-		outBmpA.flush();
-		outBmpA.close();
+		File fileBmpTiger = new File("resources/file2.bmp");
+		byte[] bytesBmpTiger = Files.readAllBytes(fileBmpTiger.toPath());
+		FileOutputStream fileOutBmpTiger = new FileOutputStream(
+				"converted/tigerBmpConverted1.pdf");
 
 		configurations = new TxtImageConfiguration();
 		configurations.setPageSize(EPageSize.A1);		
-		
-		converterManagerBmp = new ConverterManager();
-		File fileBmpTiger = new File("resources/file2.bmp");
-		byte[] bytesBmpTiger = Files.readAllBytes(fileBmpTiger.toPath());
-		
-		byte[] fileConvertedBmpTiger = converterManagerBmp
-				.createFor(EFormat.BMP)
-				.setFile(bytesBmpTiger)
+
+		ConverterManager
+				.createConverterFor(EFormat.BMP)
+				.from(bytesBmpTiger)
+				.to(fileOutBmpTiger)
 				.setConfigurations(configurations)
 				.validade()
 				.convert();
 
-		FileOutputStream outBmpTiger = new FileOutputStream(
-				"converted/tigerBmpConverted1.pdf");
-		outBmpTiger.write(fileConvertedBmpTiger);
-		outBmpTiger.flush();
-		outBmpTiger.close();
-		
-		ConverterManager converterManagerRtf = new ConverterManager();
+
 		File fileRtf = new File("resources/file.rtf");
 		byte[] bytesRtf = Files.readAllBytes(fileRtf.toPath());
-		
-		byte[] fileConvertedRtf = converterManagerRtf
-				.createFor(EFormat.RTF)
-				.setFile(bytesRtf)
+		FileOutputStream fileOutRtf = new FileOutputStream(
+				"converted/rtfConverted1.pdf");
+	
+		ConverterManager
+				.createConverterFor(EFormat.RTF)
+				.from(bytesRtf)
+				.to(fileOutRtf)
 				.validade()
 				.convert();
 
-		FileOutputStream outRtf = new FileOutputStream(
-				"converted/rtfConverted1.pdf");
-		outRtf.write(fileConvertedRtf);
-		outRtf.flush();
-		outRtf.close();		
-		
-		ConverterManager converterManagerDoc = new ConverterManager();
 		File fileDoc = new File("resources/file.doc");
 		byte[] fileContentDoc = Files.readAllBytes(fileDoc.toPath());
-		
-		byte[] fileConvertedDoc = converterManagerDoc
-				.createFor(EFormat.DOC)
-				.setFile(fileContentDoc)
+		FileOutputStream fileOutDoc = new FileOutputStream(
+				"converted/docConverted1.pdf");
+
+		ConverterManager
+				.createConverterFor(EFormat.DOC)
+				.from(fileContentDoc)
+				.to(fileOutDoc)
 				.validade()
 				.convert();
 
-		FileOutputStream outDoc = new FileOutputStream(
-				"converted/docConverted1.pdf");
-		outDoc.write(fileConvertedDoc);
-		outDoc.flush();
-		outDoc.close();		
-
-		ConverterManager converterManagerDocx = new ConverterManager();
 		File fileDocx = new File("resources/file.docx");
 		byte[] bytesDocx = Files.readAllBytes(fileDocx.toPath());
+		FileOutputStream fileOutDcox = new FileOutputStream(
+				"converted/docxConverted1.pdf");
 		
-		byte[] fileConvertedDocx = converterManagerDocx
-				.createFor(EFormat.DOCX)
-				.setFile(bytesDocx)
+		ConverterManager
+				.createConverterFor(EFormat.DOCX)
+				.from(bytesDocx)
+				.to(fileOutDcox)
 				.validade()
 				.convert();
-
-		FileOutputStream outDcox = new FileOutputStream(
-				"converted/docxConverted1.pdf");
-		outDcox.write(fileConvertedDocx);
-		outDcox.flush();
-		outDcox.close();		
 		
-		ConverterManager converterManagerOdt = new ConverterManager();
 		File fileOdt = new File("resources/file.odt");
 		byte[] bytesOdt = Files.readAllBytes(fileOdt.toPath());
-		
-		byte[] fileConvertedOdt = converterManagerOdt
-				.createFor(EFormat.ODT)
-				.setFile(bytesOdt)
+		FileOutputStream fileOutOdt = new FileOutputStream(
+				"converted/odtConverted1.pdf");
+	
+		ConverterManager
+				.createConverterFor(EFormat.ODT)
+				.from(bytesOdt)
+				.to(fileOutOdt)
 				.validade()
 				.convert();
 
-		FileOutputStream outOdt = new FileOutputStream(
-				"converted/odtConverted1.pdf");
-		outOdt.write(fileConvertedOdt);
-		outOdt.flush();
-		outOdt.close();		
-
-		ConverterManager converterManagerHtml = new ConverterManager();
 		File fileHtml = new File("resources/file.html");
 		byte[] bytesHtml = Files.readAllBytes(fileHtml.toPath());
-		
-		byte[] fileConvertedHtml = converterManagerHtml
-				.createFor(EFormat.HTML)
-				.setFile(bytesHtml)
+		FileOutputStream fileOutHtml = new FileOutputStream(
+				"converted/htmlConverted1.pdf");
+	
+		ConverterManager
+				.createConverterFor(EFormat.HTML)
+				.from(bytesHtml)
+				.to(fileOutHtml)
 				.validade()
 				.convert();
 
-		FileOutputStream outHtml = new FileOutputStream(
-				"converted/htmlConverted1.pdf");
-		outHtml.write(fileConvertedHtml);
-		outHtml.flush();
-		outHtml.close();
 	}
 
 	private void convertByFile() throws PdfConverterException, FileValidationException, FileFormatException,
 			FileNotInformedException, FileNotFoundException, IOException {
 		
-		ConverterManager converterManagerTxt = new ConverterManager();
+		File filePdf = new File("resources/file.pdf");
+		FileOutputStream fileOutPdf = new FileOutputStream(
+				"converted/pdfConverted.pdf");
+		
+		ConverterManager
+				.createConverterFor(EFormat.PDF)
+				.from(filePdf)
+				.to(fileOutPdf)
+				.validade()
+				.convert();
+		
 		File fileTxt = new File("resources/file.txt");
-		byte[] fileConvertedTxt = converterManagerTxt
-				.createFor(EFormat.TXT)
-				.setFile(fileTxt)
+		FileOutputStream fileOutTxt = new FileOutputStream(
+				"converted/txtConverted.pdf");
+		
+		ConverterManager
+				.createConverterFor(EFormat.TXT)
+				.from(fileTxt)
+				.to(fileOutTxt)
 				.validade()
 				.convert();
 
-		FileOutputStream outTxt = new FileOutputStream(
-				"converted/txtConverted.pdf");
-		outTxt.write(fileConvertedTxt);
-		outTxt.flush();
-		outTxt.close();
-		
+		File fileGif = new File("resources/file.gif");
+		FileOutputStream fileOutGif = new FileOutputStream(
+				"converted/gifConverted.pdf");
+
 		TxtImageConfiguration configurations = new TxtImageConfiguration();
 		configurations.setPageSize(EPageSize.A3);
 
-		ConverterManager converterManagerGif = new ConverterManager();
-		File fileGif = new File("resources/file.gif");
-		byte[] fileConvertedGif = converterManagerGif
-				.createFor(EFormat.GIF)
-				.setFile(fileGif)
+		ConverterManager
+				.createConverterFor(EFormat.GIF)
+				.from(fileGif)
+				.to(fileOutGif)
 				.setConfigurations(configurations)
 				.validade()
 				.convert();
 
-		FileOutputStream outGif = new FileOutputStream(
-				"converted/gifConverted.pdf");
-		outGif.write(fileConvertedGif);
-		outGif.flush();
-		outGif.close();
-		
+		File fileTiff = new File("resources/file.tif");
+		FileOutputStream fileOutTiff = new FileOutputStream(
+				"converted/tiffConverted.pdf");
+
 		configurations = new TxtImageConfiguration();
 		configurations.setPageSize(EPageSize.A4);
-		
-		ConverterManager converterManagerTiff = new ConverterManager();
-		File fileTiff = new File("resources/file.tif");
-		byte[] fileConvertedTiff = converterManagerTiff
-				.createFor(EFormat.TIFF)
-				.setFile(fileTiff)
+
+		ConverterManager
+				.createConverterFor(EFormat.TIFF)
+				.from(fileTiff)
+				.to(fileOutTiff)
 				.setConfigurations(configurations)
 				.validade()
 				.convert();
 
-		FileOutputStream outTiff = new FileOutputStream(
-				"converted/tiffConverted.pdf");
-		outTiff.write(fileConvertedTiff);
-		outTiff.flush();
-		outTiff.close();
-
-		ConverterManager converterManagerJpeg = new ConverterManager();
 		File fileJpeg = new File("resources/file.jpg");
-		byte[] fileConvertedJpeg = converterManagerJpeg
-				.createFor(EFormat.JPEG)
-				.setFile(fileJpeg)
-				.validade()
-				.convert();
-
-		FileOutputStream outJpeg = new FileOutputStream(
+		FileOutputStream fileOutJpeg = new FileOutputStream(
 				"converted/jpgConverted.pdf");
-		outJpeg.write(fileConvertedJpeg);
-		outJpeg.flush();
-		outJpeg.close();
 		
-		ConverterManager converterManagerPng = new ConverterManager();
+		ConverterManager
+				.createConverterFor(EFormat.JPEG)
+				.from(fileJpeg)
+				.to(fileOutJpeg)
+				.validade()
+				.convert();
+
 		File filePng = new File("resources/file.png");
-		byte[] fileConvertedPng = converterManagerPng
-				.createFor(EFormat.PNG)
-				.setFile(filePng)
-				.validade()
-				.convert();
-
-		FileOutputStream outPng = new FileOutputStream(
+		FileOutputStream fileOutPng = new FileOutputStream(
 				"converted/pngConverted.pdf");
-		outPng.write(fileConvertedPng);
-		outPng.flush();
-		outPng.close();
-
-		ConverterManager converterManagerBmp = new ConverterManager();
-		File fileBmpA = new File("resources/file1.bmp");
-		byte[] fileConvertedBmpA = converterManagerBmp
-				.createFor(EFormat.BMP)
-				.setFile(fileBmpA)
+		
+		ConverterManager
+				.createConverterFor(EFormat.PNG)
+				.from(filePng)
+				.to(fileOutPng)
 				.validade()
 				.convert();
 
-		FileOutputStream outBmpA = new FileOutputStream(
+		File fileBmpA = new File("resources/file1.bmp");
+		FileOutputStream fileOutBmpA = new FileOutputStream(
 				"converted/bmpConverted.pdf");
-		outBmpA.write(fileConvertedBmpA);
-		outBmpA.flush();
-		outBmpA.close();
 		
+		ConverterManager
+				.createConverterFor(EFormat.BMP)
+				.from(fileBmpA)
+				.to(fileOutBmpA)
+				.validade()
+				.convert();
+
+		File fileBmpL = new File("resources/file1.bmp");
+		FileOutputStream fileOutBmpL = new FileOutputStream(
+				"converted/bmpConvertedL.pdf");
+
 		configurations = new TxtImageConfiguration();
 		configurations.setOrientation(EOrientation.LANDSCAPE);
 		
-		converterManagerBmp = new ConverterManager();
-		File fileBmpL = new File("resources/file1.bmp");
-		byte[] fileConvertedBmpL = converterManagerBmp
-				.createFor(EFormat.BMP)
-				.setFile(fileBmpL)
+		ConverterManager
+				.createConverterFor(EFormat.BMP)
+				.from(fileBmpL)
+				.to(fileOutBmpL)
 				.setConfigurations(configurations)
 				.validade()
 				.convert();
 
-		FileOutputStream outBmpL = new FileOutputStream(
-				"converted/bmpConvertedL.pdf");
-		outBmpL.write(fileConvertedBmpL);
-		outBmpL.flush();
-		outBmpL.close();
-
-		converterManagerBmp = new ConverterManager();
 		File fileBmp = new File("resources/file2.bmp");
-		byte[] fileConvertedBmp = converterManagerBmp
-				.createFor(EFormat.BMP)
-				.setFile(fileBmp)
-				.validade()
-				.convert();
-
-		FileOutputStream outBmp = new FileOutputStream(
+		FileOutputStream fileOutBmp2 = new FileOutputStream(
 				"converted/tigerBmpConverted.pdf");
-		outBmp.write(fileConvertedBmp);
-		outBmp.flush();
-		outBmp.close();
 
-		ConverterManager converterManagerRtf = new ConverterManager();
+		ConverterManager
+				.createConverterFor(EFormat.BMP)
+				.from(fileBmp)
+				.to(fileOutBmp2)
+				.validade()
+				.convert();
+
 		File fileRtf = new File("resources/file.rtf");
-		byte[] fileConvertedRtf = converterManagerRtf
-				.createFor(EFormat.RTF)
-				.setFile(fileRtf)
-				.validade()
-				.convert();
-
-		FileOutputStream outRtf = new FileOutputStream(
+		FileOutputStream fileOutRtf = new FileOutputStream(
 				"converted/rtfConverted.pdf");
-		outRtf.write(fileConvertedRtf);
-		outRtf.flush();
-		outRtf.close();		
+		
+		ConverterManager
+				.createConverterFor(EFormat.RTF)
+				.from(fileRtf)
+				.to(fileOutRtf)
+				.validade()
+				.convert();
 
-		ConverterManager converterManagerDoc = new ConverterManager();
 		File fileDoc = new File("resources/file.doc");
-		byte[] fileConvertedDoc = converterManagerDoc
-				.createFor(EFormat.DOC)
-				.setFile(fileDoc)
-				.validade()
-				.convert();
-
-		FileOutputStream outDoc = new FileOutputStream(
+		FileOutputStream fileOutDoc = new FileOutputStream(
 				"converted/docConverted.pdf");
-		outDoc.write(fileConvertedDoc);
-		outDoc.flush();
-		outDoc.close();		
+		
+		ConverterManager
+				.createConverterFor(EFormat.DOC)
+				.from(fileDoc)
+				.to(fileOutDoc)
+				.validade()
+				.convert();
 
-		ConverterManager converterManagerDocx = new ConverterManager();
 		File fileDocx = new File("resources/file.docx");
-		byte[] fileConvertedDocx = converterManagerDocx
-				.createFor(EFormat.DOCX)
-				.setFile(fileDocx)
-				.validade()
-				.convert();
-
-		FileOutputStream outDocx = new FileOutputStream(
+		FileOutputStream fileOutDocx = new FileOutputStream(
 				"converted/docxConverted.pdf");
-		outDocx.write(fileConvertedDocx);
-		outDocx.flush();
-		outDocx.close();		
-		
-		ConverterManager converterManagerOdt = new ConverterManager();
+
+		ConverterManager
+				.createConverterFor(EFormat.DOCX)
+				.from(fileDocx)
+				.to(fileOutDocx)
+				.validade()
+				.convert();
+
 		File fileOdt = new File("resources/file.odt");
-		byte[] fileConvertedOdt = converterManagerOdt
-				.createFor(EFormat.ODT)
-				.setFile(fileOdt)
-				.validade()
-				.convert();
-
-		FileOutputStream outOdt = new FileOutputStream(
+		FileOutputStream fileOutOdt = new FileOutputStream(
 				"converted/odtConverted.pdf");
-		outOdt.write(fileConvertedOdt);
-		outOdt.flush();
-		outOdt.close();		
 		
-		ConverterManager converterManagerHtml = new ConverterManager();
-		File fileHtml = new File("resources/file.html");
-		byte[] fileConvertedHtml = converterManagerHtml
-				.createFor(EFormat.HTML)
-				.setFile(fileHtml)
+		ConverterManager
+				.createConverterFor(EFormat.ODT)
+				.from(fileOdt)
+				.to(fileOutOdt)
 				.validade()
 				.convert();
 
-		FileOutputStream outHtml = new FileOutputStream(
+		File fileHtml = new File("resources/file.html");
+		FileOutputStream fileOutHtml = new FileOutputStream(
 				"converted/htmlConverted.pdf");
-		outHtml.write(fileConvertedHtml);
-		outHtml.flush();
-		outHtml.close();
+		
+		ConverterManager
+				.createConverterFor(EFormat.HTML)
+				.from(fileHtml)
+				.to(fileOutHtml)
+				.validade()
+				.convert();
 	}
 }
 

@@ -4,13 +4,16 @@
 * It's possible to set the page size and page orientation for Txt/Images.
 * Converts files one by one.
 
-
-# Version 2.3.2(released 17/09/2019)
+# Version 2.3.1(released 16/09/2019)
 * Enable passing a list of files to convert.
 * Improvement the performance
 * Added GenericConvert
 * Improvement Maven dependencies
 * Converter for PDF(Merge pdf's)
+
+# Version 2.3.2(released 17/09/2019)
+* Fix in GenericConvert
+
 <!--
 # Version 2.6.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.

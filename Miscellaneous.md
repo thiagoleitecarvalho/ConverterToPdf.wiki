@@ -9,14 +9,14 @@
 ```java
 FormatUtils.getType(getSource("file.gif"));
 
-Result: An enum which represent EFormat.GIF.
+Result: EFormat.GIF
 ```
 * To Check if a file it's an image:
 
 ```java
 FormatUtils.isImage(getSource("file.doc"));
 
-Result: false.
+Result: false
 ```
 
 * To check is a file it's an office file:
@@ -24,7 +24,7 @@ Result: false.
 ```java
 FormatUtils.isOffice(getSource("file.docx"));
 
-Result: true.
+Result: true
 ```
 
 * To check is a file it's a TXT:
@@ -32,7 +32,7 @@ Result: true.
 ```java
 FormatUtils.isTxt(getSource("file.txt"));
 
-Result: true.
+Result: true
 ```
 
 * To check is a file it's a HTML:
@@ -40,7 +40,7 @@ Result: true.
 ```java
 FormatUtils.isHtml(getSource("file.bmp"));
 
-Result: false.
+Result: false
 ```
 
 * To check is a file it's a PDF:
@@ -48,7 +48,7 @@ Result: false.
 ```java
 FormatUtils.isPdf(getSource("file.pdf"));
 
-Result: true.
+Result: true
 ```
 
 * To detect the mime type:
@@ -56,7 +56,7 @@ Result: true.
 ```java
 FormatUtils.getMimeType(getSource("file.png"));
 
-Result: "image/png".
+Result: "image/png"
 ```
 
 

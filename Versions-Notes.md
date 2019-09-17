@@ -5,7 +5,7 @@
 * Converts files one by one.
 
 
-# Version 2.3.1
+# Version 2.3.1(released 16/09/2019)
 * Enable passing a list of files to convert.
 * Improvement the performance
 * Added GenericConvert

@@ -1,8 +1,12 @@
 # Miscellaneous
 
-* ConverterToPdf provides the `FormatUtils` class, which is useful for detecting mime types and file types. Use it whenever you need to find out the file type.
+Some classes used internally in ConverterToPdf can help you interact with the component. The following are some examples.
 
-## FormatUtils Examples
+## FormatUtils
+
+ConverterToPdf provides the `FormatUtils` class, which is useful for detecting mime types and file types. Use it whenever you need to find out the file type.
+
+### Examples
 
 * To detect the type, you can use `getType`
 

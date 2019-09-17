@@ -8,7 +8,7 @@ Generic conversions are useful when you need to convert a heterogeneous list (di
 
 ## Specific Conversions
 
-Specific conversions are another way to work with ConverterToPdf. In this type of conversion, we can pass only one file, a list of files, or the bytes representing a specific file. This conversion is faster than generic conversions because there are no changes between converters. To see the examples, go to the `convertByByte ()` and `convertByFile ()` methods. If you need to, type specific settings can be passed. 
+Specific conversions are another way to work with ConverterToPdf. In this type of conversion, we can pass only one file, a list of files(see HTML conversion), or the bytes representing a specific file. This conversion is faster than generic conversions because there are no changes between converters. To see the examples, go to the `convertByByte ()` and `convertByFile ()` methods. If you need to, type specific settings can be passed. 
 
 ## Codes
 
@@ -397,13 +397,14 @@ public class Example {
 			.validade()
 			.convert();
 
-		File fileHtml = new File("resources/file.html");
+		File fileHtml1 = new File("resources/file.html");
+		File fileHtml2 = new File("resources/file.html");
 		FileOutputStream fileOutHtml = new FileOutputStream(
 				"converted/htmlConverted.pdf");
 		
 		ConverterManager
 			.createConverterFor(EFormat.HTML)
-			.from(fileHtml)
+			.from(fileHtml1, fileHtml2)
 			.to(fileOutHtml)
 			.validade()
 			.convert();

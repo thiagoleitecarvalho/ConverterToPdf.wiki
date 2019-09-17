@@ -4,21 +4,21 @@ Some classes used internally in ConverterToPdf can help you to interact with the
 
 ## FormatUtils
 
-ConverterToPdf provides the `FormatUtils` class, which is useful for detecting mime types and file types. Use it whenever you need to find out the file type.
+ConverterToPdf provides the `FormatUtils` class, which is useful for detecting mime types and file types. Use it whenever you need to find out the file type. If desired, the bytes may be passed instead of the file.
 
 ### Examples
 
 * To detect the type, you can use `getType`
 
 ```java
-FormatUtils.getType(getSource("file.gif"));
+FormatUtils.getType(new File("file.gif"));
 
 Result: EFormat.GIF
 ```
 * To Check if a file it's an image:
 
 ```java
-FormatUtils.isImage(getSource("file.doc"));
+FormatUtils.isImage(new File("file.doc"));
 
 Result: false
 ```
@@ -26,7 +26,7 @@ Result: false
 * To check is a file it's an office file:
 
 ```java
-FormatUtils.isOffice(getSource("file.docx"));
+FormatUtils.isOffice(new File("file.docx"));
 
 Result: true
 ```
@@ -34,7 +34,7 @@ Result: true
 * To check is a file it's a TXT:
 
 ```java
-FormatUtils.isTxt(getSource("file.txt"));
+FormatUtils.isTxt(new File("file.txt"));
 
 Result: true
 ```
@@ -42,7 +42,7 @@ Result: true
 * To check is a file it's a HTML:
 
 ```java
-FormatUtils.isHtml(getSource("file.bmp"));
+FormatUtils.isHtml(new File("file.bmp"));
 
 Result: false
 ```
@@ -50,7 +50,7 @@ Result: false
 * To check is a file it's a PDF:
 
 ```java
-FormatUtils.isPdf(getSource("file.pdf"));
+FormatUtils.isPdf(new File("file.pdf"));
 
 Result: true
 ```
@@ -58,7 +58,7 @@ Result: true
 * To detect the mime type:
 
 ```java
-FormatUtils.getMimeType(getSource("file.png"));
+FormatUtils.getMimeType(new File("file.png"));
 
 Result: "image/png"
 ```

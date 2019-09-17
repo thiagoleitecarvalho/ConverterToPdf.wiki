@@ -2,6 +2,16 @@
 
 The Example class provides complete code to make conversions available today. This provides examples that show how to do type-specific conversions or generic conversions.
 
+## Generic Conversions
+
+Generic conversions are useful when you need to convert a heterogeneous list (different types) of files. In this type of conversion, the settings are not applicable. Another feature is that this conversion is slower than Specific Conversions, especially if we have Office files in the list. To see the example, go to the `convertByGenericConverter ()` method.
+
+## Specific Conversions
+
+Specific conversions are another way to work with ConverterToPdf. In this type of conversion, we can pass only one file, a list of files, or the bytes representing a specific file. This conversion is faster than generic conversions because there are no changes between converters. To see the examples, go to the `convertByByte ()` and `convertByFile ()` methods.
+
+## Code
+
 ```java
 package client.example;
 

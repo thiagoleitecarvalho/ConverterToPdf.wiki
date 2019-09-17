@@ -10,7 +10,7 @@ Generic conversions are useful when you need to convert a heterogeneous list (di
 
 Specific conversions are another way to work with ConverterToPdf. In this type of conversion, we can pass only one file, a list of files, or the bytes representing a specific file. This conversion is faster than generic conversions because there are no changes between converters. To see the examples, go to the `convertByByte ()` and `convertByFile ()` methods. If you need to, type specific settings can be passed. 
 
-## Code
+## Codes
 
 ```java
 package client.example;

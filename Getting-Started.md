@@ -4,7 +4,7 @@ ConverterToPdf has a simple architecture. It's a layer on some third-party compo
 
 <img src="https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/images/architecture.jpg">
 
-Basically, it has a engine that receives files that will be processed by converters. These converters communicate with the iText, JTidy, Flyinf Saucer and JODConverter libraries. Thus, bytes representing PDF files are returned. 
+Basically, it has a engine that receives files that will be processed by converters. These converters communicate with the iText, JTidy, Flyinf Saucer and JODConverter libraries. Thus, streams representing PDF files are returned. 
 
 For this engine to work, the following classes are available. These are the main classes, but there are still others that support them.
 

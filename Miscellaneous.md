@@ -1,6 +1,6 @@
 # Miscellaneous
 
-Some classes used internally in ConverterToPdf can help you interact with the component. The following are some examples.
+Some classes used internally in ConverterToPdf can help you to interact with the component. The following are some examples.
 
 ## FormatUtils
 

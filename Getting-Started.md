@@ -19,7 +19,7 @@ To start using ConverterToPdf you need to configure your pom.xml to import the j
 <dependency>
     <groupId>com.github.thiagoleitecarvalho</groupId>
     <artifactId>convertertopdf</artifactId>
-    <version>2.3.1</version>
+    <version>2.3.2</version>
 </dependency>
 ```
 

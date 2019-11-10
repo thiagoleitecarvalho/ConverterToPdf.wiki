@@ -14,12 +14,12 @@
 # Version 2.3.2(released 17/09/2019)
 * Fix in GenericConvert
 
-
+<!--
 # Version 2.4.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
 * Tika customization for SXC, SXI converters.
 * Removed `from (byte [] bytes)` from the `AbstractConverter` class (see FAQ)
-<!--
+
 # Version 2.6.0
 * Add page numbers in converted pdf's.
 * Add log

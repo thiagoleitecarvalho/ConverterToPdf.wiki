@@ -42,6 +42,5 @@ This is a source file configuration problem on doc, odt, etc. Generally the file
 
 When converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI were added, Tika could not correctly detect the type of some of these files from their bytes. Therefore, for better operation, the method `from(byte[] bytes)` has been removed. If this problem is corrected one day, the method will return.
 -->
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Miscellaneous)
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
-[Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)

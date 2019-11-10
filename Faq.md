@@ -38,6 +38,10 @@ It is an iText bug. When pdf does not have EOF configured correctly, iText 2.1.7
 
 This is a source file configuration problem. Generally the file has images, graphics, etc. that are not configured for the text to be around them. This makes the generated pdf inconsistent.
 
+## Why from version 2.4.0 the `from(byte[] bytes)` method is no longer available?
+
+When converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI were added, Tika could not correctly detect the type of some of these files from their bytes. Therefore, for better operation, the method has been removed. If this problem is corrected one day, the method will return.
+
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Miscellaneous)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
 [Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)

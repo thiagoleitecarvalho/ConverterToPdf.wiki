@@ -10,7 +10,7 @@
 
 * [Sometimes converting PDFs is very processor intensive. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-PDFs-is-very-processor-intensive-What-is-going-on)
 
-* [Sometimes converting office files generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-office-files-generates-pdfs-with-overlapping-pages-What-is-going-on)
+* [Sometimes converting text office files generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-text-office-files-generates-pdfs-with-overlapping-pages-What-is-going-on)
 
 * [Why from version 2.4.0 the from(byte[] bytes) method is no longer available?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-from-version-2-4-0-the-from(byte[]-bytes)-method-is-no-longer-available)
 
@@ -36,7 +36,7 @@ It is an iText bug. When pdf does not have EOF configured correctly, iText 2.1.7
 
 ## Sometimes converting text office files generates pdfs with overlapping pages. What is going on?
 
-This is a source file configuration problem. Generally the file has images, graphics, etc. that are not configured for the text to be around them. This makes the generated pdf inconsistent.
+This is a source file configuration problem on doc, odt, etc. Generally the file has images, graphics, etc. that are not configured for the text to be around them. This makes the generated pdf inconsistent.
 
 ## Why from version 2.4.0 the from(byte[] bytes) method is no longer available?
 

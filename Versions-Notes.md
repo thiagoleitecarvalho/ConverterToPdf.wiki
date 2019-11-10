@@ -36,5 +36,6 @@
 * It's possible to set optional configurations to HtmlConverter.
 -->
 
-[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)
+[<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Miscellaneous)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)
+[Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)

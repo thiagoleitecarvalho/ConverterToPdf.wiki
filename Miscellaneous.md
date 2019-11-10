@@ -68,6 +68,6 @@ Result: "image/png"
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Supported-Formats)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/)
-[Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/FAQ)
+[Next>>](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Versions-Notes)
 
 

@@ -12,7 +12,7 @@
 
 * [Sometimes converting text office files generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-text-office-files-generates-pdfs-with-overlapping-pages-What-is-going-on)
 
-* [Why is the byte conversion method from version 2.4.0 no longer available?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-is-the-byte-conversion-method-from-version-2-4-0-no-longer-available)
+* [Why is the byte conversion method from version 2.4.0 no longer available?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-is-the-byte-conversion-method-from-version-2.4.0-no-longer-available)
 
 ## Why do you use so old version of iText?
 

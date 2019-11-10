@@ -12,7 +12,7 @@
 
 * [Sometimes converting text office files generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-text-office-files-generates-pdfs-with-overlapping-pages-What-is-going-on)
 
-* [Why from version 2.4.0 the from(byte[] bytes) method is no longer available?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-from-version-240-the-frombyte[]-bytes-method-is-no-longer-available)
+* [Why is the byte conversion method from version 2.4.0 no longer available?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-is-the-byte-conversion-method-from-version-2-4-0-no-longer-available)
 
 ## Why do you use so old version of iText?
 
@@ -38,9 +38,9 @@ It is an iText bug. When pdf does not have EOF configured correctly, iText 2.1.7
 
 This is a source file configuration problem on doc, odt, etc. Generally the file has images, graphics, etc. that are not configured for the text to be around them. This makes the generated pdf inconsistent.
 
-## Why from version 2.4.0 the from(byte[] bytes) method is no longer available?
+## Why is the byte conversion method from version 2.4.0 no longer available? 
 
-When converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI were added, Tika could not correctly detect the type of some of these files from their bytes. Therefore, for better operation, the method has been removed. If this problem is corrected one day, the method will return.
+When converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI were added, Tika could not correctly detect the type of some of these files from their bytes. Therefore, for better operation, the method `from(byte[] bytes)` has been removed. If this problem is corrected one day, the method will return.
 
 [<<Back](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Miscellaneous)
 [Index](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki)

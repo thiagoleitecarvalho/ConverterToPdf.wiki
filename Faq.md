@@ -34,7 +34,7 @@ Because these characteristics belong to the input file, in the case DOC, ODT, PP
 
 It is an iText bug. When pdf does not have EOF configured correctly, iText 2.1.7 loops, which creates a heap space error or throws IOException. Unfortunately, this situation has no programmatic solution. But if it is possible to rebuild the file, these problems disappear.
 
-## Sometimes converting text office files like doc, odt, etc generates pdfs with overlapping pages. What is going on?
+## Sometimes converting text office files(doc, odt, etc) generates pdfs with overlapping pages. What is going on?
 
 This is a source file configuration problem. Generally the file has images, graphics, etc. that are not configured for the text to be around them. This makes the generated pdf inconsistent.
 

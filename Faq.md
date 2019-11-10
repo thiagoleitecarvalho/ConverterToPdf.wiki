@@ -10,7 +10,7 @@
 
 * [Sometimes converting PDFs is very processor intensive. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-PDFs-is-very-processor-intensive-What-is-going-on)
 
-* [Sometimes converting office files like doc, odt, etc generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-office-files-like-doc,-odt,-etc-generates-pdfs-with-overlapping-pages-What-is-going-on)
+* [Sometimes converting office files like doc, odt, etc generates pdfs with overlapping pages. What is going on?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Sometimes-converting-office-files-like-doc-odt-etc-generates-pdfs-with-overlapping-pages-What-is-going-on)
 
 * [Why from version 2.4.0 the from(byte[] bytes) method is no longer available?](https://github.com/thiagoleitecarvalho/ConverterToPdf/wiki/Faq#Why-from-version-2-4-0-the-from(byte[]-bytes)-method-is-no-longer-available)
 

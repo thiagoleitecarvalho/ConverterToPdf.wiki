@@ -20,19 +20,19 @@
 * Tika customization for SXC, SXI converters.
 * Removed `from (byte [] bytes)` from the `AbstractConverter` class (see FAQ)
 
-# Version 2.6.0
+# Version 2.5.0
 * Add page numbers in converted pdf's.
 * Add log
 
-# Version 2.9.0
+# Version 2.6.0
 * Add watermark.
 * I18N
 * Abort on error(aborta ou pula arquivo com erro)
 
-# Version 2.10.0
+# Version 2.7.0
 * It's possible to set optional configurations to OfficeConverter.
 
-# Version 2.11.0
+# Version 2.8.0
 * It's possible to set optional configurations to HtmlConverter.
 -->
 

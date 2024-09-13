@@ -14,6 +14,9 @@
 # Version 2.3.2(released 17/09/2019)
 * Fix in GenericConvert
 
+# Version 2.3.3(released 13/09/2024)
+* Update Tika version. 1.9 to 1.18
+
 <!--
 # Version 2.4.0
 * Converters for XLS, XLSX, PPT, PPTX, ODS, ODP, SXW, SXC, SXI.
